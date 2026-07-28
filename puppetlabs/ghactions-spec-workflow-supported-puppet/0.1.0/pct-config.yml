@@ -7,7 +7,7 @@ template:
   version: 0.1.0
   url: https://github.com/puppetlabs/baker-round
   rename:
-    - source: ".github/workflows/workflow.yml.tmpl"
+    - source: ".github/workflows/workflow.yml"
       target: ".github/workflows/{{.pct_name}}.yml"
 
 ghactions_spec:

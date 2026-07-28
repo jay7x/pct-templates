@@ -7,9 +7,9 @@ template:
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-puppet-fact
   rename:
-    - source: "lib/facter/fact.rb.tmpl"
+    - source: "lib/facter/fact.rb"
       target: "lib/facter/{{.pct_name}}.rb"
-    - source: "spec/unit/facter/fact_spec.rb.tmpl"
+    - source: "spec/unit/facter/fact_spec.rb"
       target: "spec/unit/facter/{{.pct_name}}_spec.rb"
 
 # puppet_fact:

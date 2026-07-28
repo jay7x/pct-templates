@@ -7,9 +7,9 @@ template:
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-bolt-pwsh-task
   rename:
-    - source: "tasks/task.ps1.tmpl"
+    - source: "tasks/task.ps1"
       target: "tasks/{{.pct_name}}.ps1"
-    - source: "tasks/task.json.tmpl"
+    - source: "tasks/task.json"
       target: "tasks/{{.pct_name}}.json"
 
 bolt_pwsh_task:

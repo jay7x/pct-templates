@@ -9,13 +9,13 @@ template:
   rename:
     - source: "lib/puppet/provider/resource"
       target: "lib/puppet/provider/{{.pct_name}}"
-    - source: "lib/puppet/provider/resource/provider.rb.tmpl"
+    - source: "lib/puppet/provider/resource/provider.rb"
       target: "lib/puppet/provider/{{.pct_name}}/{{.pct_name}}.rb"
-    - source: "lib/puppet/type/resource_type.rb.tmpl"
+    - source: "lib/puppet/type/resource_type.rb"
       target: "lib/puppet/type/{{.pct_name}}_type.rb"
-    - source: "spec/unit/puppet/provider/resource_spec.rb.tmpl"
+    - source: "spec/unit/puppet/provider/resource_spec.rb"
       target: "spec/unit/puppet/provider/{{.pct_name}}_spec.rb"
-    - source: "spec/unit/puppet/type/resource_type_spec.rb.tmpl"
+    - source: "spec/unit/puppet/type/resource_type_spec.rb"
       target: "spec/unit/puppet/type/{{.pct_name}}_type_spec.rb"
 
 rsapi:

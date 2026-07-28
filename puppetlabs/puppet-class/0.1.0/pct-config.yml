@@ -7,9 +7,9 @@ template:
   version: 0.1.0
   url: https://github.com/puppetlabs/baker-round
   rename:
-    - source: "manifests/class.pp.tmpl"
+    - source: "manifests/class.pp"
       target: "manifests/{{.pct_name}}.pp"
-    - source: "spec/classes/class_spec.rb.tmpl"
+    - source: "spec/classes/class_spec.rb"
       target: "spec/classes/{{.pct_name}}_spec.rb"
 
 puppet_class:
