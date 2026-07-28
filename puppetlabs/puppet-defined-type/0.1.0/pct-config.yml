@@ -6,5 +6,10 @@ template:
   display: "Puppet Defined Type"
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-puppet-defined-type
+  rename:
+    - source: "manifests/type.pp.tmpl"
+      target: "manifests/{{.pct_name}}.pp"
+    - source: "spec/defines/type_spec.rb.tmpl"
+      target: "spec/defines/{{.pct_name}}_spec.rb"
 
 # puppet_defined_type:

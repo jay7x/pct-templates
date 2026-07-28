@@ -6,6 +6,11 @@ template:
   display: Puppet Class
   version: 0.1.0
   url: https://github.com/puppetlabs/baker-round
+  rename:
+    - source: "manifests/class.pp.tmpl"
+      target: "manifests/{{.pct_name}}.pp"
+    - source: "spec/classes/class_spec.rb.tmpl"
+      target: "spec/classes/{{.pct_name}}_spec.rb"
 
 puppet_class:
   module_name: module_name

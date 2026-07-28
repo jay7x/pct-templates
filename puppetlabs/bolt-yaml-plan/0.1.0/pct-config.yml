@@ -6,5 +6,8 @@ template:
   display: "Bolt YAML Plan"
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-bolt-yaml-plan
+  rename:
+    - source: "plans/plan.yaml.tmpl"
+      target: "plans/{{.pct_name}}.yaml"
 
 # bolt-yaml-plan:

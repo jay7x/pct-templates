@@ -6,6 +6,9 @@ template:
   display: GHActions for Spec Tests with Supported Puppet Versions
   version: 0.1.0
   url: https://github.com/puppetlabs/baker-round
+  rename:
+    - source: ".github/workflows/workflow.yml.tmpl"
+      target: ".github/workflows/{{.pct_name}}.yml"
 
 ghactions_spec:
   name: "Spec Tests"

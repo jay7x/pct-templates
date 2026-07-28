@@ -6,5 +6,10 @@ template:
   display: Puppet Fact
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-puppet-fact
+  rename:
+    - source: "lib/facter/fact.rb.tmpl"
+      target: "lib/facter/{{.pct_name}}.rb"
+    - source: "spec/unit/facter/fact_spec.rb.tmpl"
+      target: "spec/unit/facter/{{.pct_name}}_spec.rb"
 
 # puppet_fact:

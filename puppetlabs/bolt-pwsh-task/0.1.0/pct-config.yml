@@ -6,6 +6,11 @@ template:
   display: "Bolt PowerShell Task"
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-bolt-pwsh-task
+  rename:
+    - source: "tasks/task.ps1.tmpl"
+      target: "tasks/{{.pct_name}}.ps1"
+    - source: "tasks/task.json.tmpl"
+      target: "tasks/{{.pct_name}}.json"
 
 bolt_pwsh_task:
   description: A Geneterated Powershell Bolt Task

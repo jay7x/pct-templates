@@ -6,6 +6,9 @@ template:
   display: "Bolt Plan"
   version: 0.1.0
   url: https://github.com/puppetlabs/pct-bolt-plan
+  rename:
+    - source: "plans/plan.pp.tmpl"
+      target: "plans/{{.pct_name}}.pp"
 
 bolt_plan:
   module: <CHANGE_TO_MODULE_NAME>
